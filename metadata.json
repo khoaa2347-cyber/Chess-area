@@ -1,0 +1,6 @@
+{
+  "name": "Vua Cờ Arena",
+  "description": "Game cờ vua chuẩn Chess.com với chế độ Multiplayer trực tuyến, Offline 2 người và 4 cấp độ Bot (150, 600, 1200, 2000 Ultra).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
